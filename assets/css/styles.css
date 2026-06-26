@@ -1,0 +1,187 @@
+/* ==========================================================================
+   Scottco — design system layer (sits on top of Tailwind Play CDN)
+   Brand colors, typography, components, and motion live here.
+   ========================================================================== */
+
+:root {
+  /* Brand */
+  --navy: #0A2540;       /* primary / trust */
+  --navy-700: #0E3357;
+  --navy-600: #134174;
+  --blue: #1F7AE0;       /* interactive / cooling */
+  --blue-600: #1668c4;
+  --red: #E03B2F;        /* heating / urgency */
+  --red-600: #c5281d;
+  --green: #1E9E5A;      /* guarantees */
+
+  /* Neutrals */
+  --ink: #0F1B2A;
+  --muted: #5B6B7C;
+  --line: #E2E8F0;
+  --surface: #F5F8FC;
+  --white: #ffffff;
+
+  /* System */
+  --radius: 1rem;
+  --radius-sm: 0.625rem;
+  --shadow-sm: 0 1px 2px rgba(10, 37, 64, .06), 0 1px 3px rgba(10, 37, 64, .08);
+  --shadow: 0 10px 30px -12px rgba(10, 37, 64, .18);
+  --shadow-lg: 0 24px 60px -20px rgba(10, 37, 64, .28);
+  --ring: 0 0 0 3px rgba(31, 122, 224, .35);
+  --container: 80rem; /* max-w-7xl */
+}
+
+* { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--white);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: "Sora", "Inter", system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* ---- Layout helpers ---------------------------------------------------- */
+.container-x { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: 1.25rem; }
+@media (min-width: 768px){ .container-x { padding-inline: 2rem; } }
+
+.section { padding-block: 4.5rem; }
+@media (min-width: 768px){ .section { padding-block: 6.5rem; } }
+
+.eyebrow {
+  display: inline-flex; align-items: center; gap: .5rem;
+  font-size: .8125rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--blue);
+}
+
+/* ---- Buttons ----------------------------------------------------------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  font-weight: 600; font-size: .9375rem; line-height: 1;
+  padding: .875rem 1.375rem; border-radius: .75rem; cursor: pointer;
+  transition: transform .18s ease, background-color .18s ease, box-shadow .18s ease, color .18s ease;
+  white-space: nowrap; border: 1px solid transparent;
+}
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: none; box-shadow: var(--ring); }
+.btn svg { width: 1.1em; height: 1.1em; }
+
+.btn-primary { background: var(--blue); color: #fff; box-shadow: 0 8px 20px -8px rgba(31,122,224,.6); }
+.btn-primary:hover { background: var(--blue-600); transform: translateY(-2px); }
+
+.btn-emergency { background: var(--red); color: #fff; box-shadow: 0 8px 20px -8px rgba(224,59,47,.55); }
+.btn-emergency:hover { background: var(--red-600); transform: translateY(-2px); }
+
+.btn-ghost { background: rgba(255,255,255,.08); color:#fff; border-color: rgba(255,255,255,.28); }
+.btn-ghost:hover { background: rgba(255,255,255,.16); transform: translateY(-2px); }
+
+.btn-outline { background:#fff; color: var(--navy); border-color: var(--line); box-shadow: var(--shadow-sm); }
+.btn-outline:hover { border-color: var(--blue); color: var(--blue); transform: translateY(-2px); }
+
+/* ---- Cards ------------------------------------------------------------- */
+.card {
+  background:#fff; border:1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.card-hover:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: rgba(31,122,224,.35); }
+
+.icon-badge {
+  display:inline-flex; align-items:center; justify-content:center;
+  width: 3.25rem; height: 3.25rem; border-radius: .9rem;
+  background: linear-gradient(135deg, rgba(31,122,224,.12), rgba(10,37,64,.10));
+  color: var(--blue);
+}
+.icon-badge.warm { background: linear-gradient(135deg, rgba(224,59,47,.12), rgba(224,59,47,.04)); color: var(--red); }
+.icon-badge svg { width: 1.6rem; height: 1.6rem; }
+
+/* ---- Header ------------------------------------------------------------ */
+.site-header { position: sticky; top: 0; z-index: 50; transition: box-shadow .25s ease, background .25s ease; }
+.site-header.scrolled { box-shadow: 0 6px 24px -16px rgba(10,37,64,.45); }
+.site-header.scrolled .utility-bar { display: none; }
+
+.nav-link { position: relative; font-weight: 500; color: var(--ink); padding: .5rem .25rem; transition: color .15s ease; }
+.nav-link:hover, .nav-link[aria-current="page"] { color: var(--blue); }
+.nav-link::after {
+  content:""; position:absolute; left:0; right:0; bottom:-2px; height:2px;
+  background: var(--blue); border-radius:2px; transform: scaleX(0); transform-origin:left;
+  transition: transform .2s ease;
+}
+.nav-link:hover::after, .nav-link[aria-current="page"]::after { transform: scaleX(1); }
+
+/* Dropdown */
+.has-dropdown > .dropdown {
+  position:absolute; top: calc(100% + .25rem); left:0; min-width: 16rem;
+  background:#fff; border:1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg);
+  padding:.5rem; opacity:0; visibility:hidden; transform: translateY(8px);
+  transition: opacity .18s ease, transform .18s ease, visibility .18s; z-index: 60;
+}
+.has-dropdown:hover > .dropdown, .has-dropdown:focus-within > .dropdown { opacity:1; visibility:visible; transform: translateY(0); }
+.dropdown a { display:flex; align-items:center; gap:.65rem; padding:.6rem .75rem; border-radius:.6rem; color: var(--ink); font-size:.925rem; transition: background .15s ease, color .15s ease; }
+.dropdown a:hover { background: var(--surface); color: var(--blue); }
+.dropdown a svg { width:1.1rem; height:1.1rem; color: var(--blue); flex: none; }
+
+/* ---- Mobile menu ------------------------------------------------------- */
+.mobile-menu { transition: opacity .25s ease, visibility .25s ease; }
+.mobile-menu[hidden] { display:block !important; opacity:0; visibility:hidden; pointer-events:none; }
+.mobile-panel { transition: transform .3s cubic-bezier(.22,1,.36,1); }
+
+/* ---- Hero -------------------------------------------------------------- */
+.hero {
+  position: relative; color:#fff; overflow:hidden;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(31,122,224,.35), transparent 60%),
+    radial-gradient(900px 500px at 0% 110%, rgba(224,59,47,.18), transparent 55%),
+    linear-gradient(160deg, #0A2540 0%, #0E3357 55%, #0A2540 100%);
+}
+.hero-grid::before {
+  content:""; position:absolute; inset:0; opacity:.12; pointer-events:none;
+  background-image: linear-gradient(rgba(255,255,255,.4) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255,255,255,.4) 1px, transparent 1px);
+  background-size: 48px 48px; mask-image: radial-gradient(70% 60% at 60% 30%, #000, transparent 75%);
+}
+.page-hero { background: linear-gradient(160deg, #0A2540, #0E3357); color:#fff; }
+
+/* ---- Trust marquee ----------------------------------------------------- */
+.stat-num { font-family:"Sora",sans-serif; font-weight:700; line-height:1; }
+
+/* ---- Reviews/quotes ---------------------------------------------------- */
+.quote-mark { font-family:"Sora",sans-serif; font-size:3.5rem; line-height:1; color: rgba(31,122,224,.25); }
+
+/* ---- Forms ------------------------------------------------------------- */
+.field-label { display:block; font-weight:600; font-size:.875rem; margin-bottom:.4rem; color: var(--ink); }
+.field {
+  width:100%; padding:.8rem 1rem; border:1px solid var(--line); border-radius:.7rem;
+  font-size:1rem; background:#fff; transition: border-color .15s ease, box-shadow .15s ease;
+}
+.field:focus { outline:none; border-color: var(--blue); box-shadow: var(--ring); }
+.req { color: var(--red); }
+
+/* ---- Footer ------------------------------------------------------------ */
+.footer-link { color: rgba(255,255,255,.72); transition: color .15s ease; }
+.footer-link:hover { color:#fff; }
+
+/* ---- Scroll reveal ----------------------------------------------------- */
+.reveal { opacity:0; transform: translateY(24px); transition: opacity .6s ease, transform .6s cubic-bezier(.22,1,.36,1); }
+.reveal.in { opacity:1; transform:none; }
+.reveal.d1 { transition-delay:.08s; }
+.reveal.d2 { transition-delay:.16s; }
+.reveal.d3 { transition-delay:.24s; }
+.reveal.d4 { transition-delay:.32s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity:1 !important; transform:none !important; transition:none !important; }
+  .btn:hover, .card-hover:hover { transform:none !important; }
+  *, *::before, *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; }
+}
+
+/* float anim for hero card */
+@keyframes floaty { 0%,100%{ transform: translateY(0) } 50%{ transform: translateY(-10px) } }
+.floaty { animation: floaty 6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce){ .floaty { animation:none; } }

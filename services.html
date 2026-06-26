@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services | Scottco — HVAC, Plumbing, Electrical & More in Amarillo, TX</title>
+  <meta name="description" content="Heating, air conditioning, plumbing, drain cleaning, electrical & generators, sheet metal, home and commercial maintenance — all from Scottco of Amarillo. Call 806-355-4663." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { navy:{DEFAULT:'#0A2540',700:'#0E3357',600:'#134174'}, brand:{DEFAULT:'#1F7AE0',600:'#1668c4'}, heat:{DEFAULT:'#E03B2F',600:'#c5281d'}, trust:'#1E9E5A', ink:'#0F1B2A', muted:'#5B6B7C', line:'#E2E8F0', surface:'#F5F8FC' },
+      fontFamily:{ display:['Sora','sans-serif'], sans:['Inter','sans-serif'] }, maxWidth:{'7xl':'80rem'},
+    } } };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[100] focus:top-3 focus:left-3 focus:bg-white focus:text-navy focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="site-header bg-white border-b border-line">
+    <div class="utility-bar bg-navy text-white text-sm">
+      <div class="container-x flex items-center justify-between gap-4 py-2">
+        <div class="flex items-center gap-5">
+          <a href="tel:8063554663" class="inline-flex items-center gap-2 font-semibold hover:text-white/80"><i data-lucide="phone" class="w-4 h-4 text-brand"></i> 806-355-4663</a>
+          <span class="hidden md:inline-flex items-center gap-2 text-white/75"><i data-lucide="clock" class="w-4 h-4 text-brand"></i> Mon–Fri 7:30a–5:00p · 24/7 Emergency</span>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="index.html#financing" class="hidden sm:inline-flex items-center gap-1.5 text-white/85 hover:text-white"><i data-lucide="badge-dollar-sign" class="w-4 h-4 text-brand"></i> Financing</a>
+          <div class="flex items-center gap-3 text-white/70">
+            <a href="#" aria-label="Facebook" class="hover:text-white"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+            <a href="#" aria-label="Instagram" class="hover:text-white"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+            <a href="#" aria-label="LinkedIn" class="hover:text-white"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container-x flex items-center justify-between gap-6 py-3.5">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0" aria-label="Scottco home">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-navy text-white font-display font-extrabold text-lg">S</span>
+        <span class="leading-none"><span class="block font-display font-extrabold text-xl text-navy tracking-tight">SCOTTCO</span><span class="block text-[11px] font-semibold tracking-wider text-muted uppercase">Trusted Since 1972</span></span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7" aria-label="Primary">
+        <div class="has-dropdown relative">
+          <button class="nav-link inline-flex items-center gap-1" aria-current="page" aria-haspopup="true">Services <i data-lucide="chevron-down" class="w-4 h-4"></i></button>
+          <div class="dropdown" role="menu">
+            <a href="#heating"><i data-lucide="flame"></i> Heating</a>
+            <a href="#cooling"><i data-lucide="snowflake"></i> Air Conditioning</a>
+            <a href="#plumbing"><i data-lucide="droplets"></i> Plumbing</a>
+            <a href="#drain"><i data-lucide="waves"></i> Drain Cleaning</a>
+            <a href="#electrical"><i data-lucide="zap"></i> Electrical &amp; Generators</a>
+            <a href="#sheet-metal"><i data-lucide="layers"></i> Sheet Metal Fabrication</a>
+            <a href="#maintenance"><i data-lucide="wrench"></i> Home Maintenance</a>
+            <a href="#commercial"><i data-lucide="building-2"></i> Commercial Maintenance</a>
+          </div>
+        </div>
+        <a href="super-service-club.html" class="nav-link">Super Service Club</a>
+        <a href="nest-pro.html" class="nav-link">Nest Pro</a>
+        <a href="construction.html" class="nav-link">Construction</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="tel:8063554663" class="btn btn-outline"><i data-lucide="phone"></i> Call</a>
+        <a href="contact.html" class="btn btn-primary"><i data-lucide="calendar-check"></i> Schedule Service</a>
+      </div>
+      <button id="menu-open" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-line text-navy" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="mobile-menu fixed inset-0 z-[80] bg-navy/50 backdrop-blur-sm lg:hidden" hidden>
+    <div class="mobile-panel absolute top-0 right-0 h-full w-[88%] max-w-sm bg-white shadow-2xl flex flex-col" style="transform:translateX(100%)">
+      <div class="flex items-center justify-between p-4 border-b border-line"><span class="font-display font-extrabold text-navy text-lg">SCOTTCO</span><button id="menu-close" class="w-11 h-11 inline-flex items-center justify-center rounded-xl border border-line" aria-label="Close menu"><i data-lucide="x" class="w-6 h-6"></i></button></div>
+      <nav class="flex-1 overflow-y-auto p-4 space-y-1" aria-label="Mobile">
+        <button data-accordion aria-expanded="false" class="w-full flex items-center justify-between py-3 font-semibold text-navy">Services <i data-lucide="chevron-down" data-chevron class="w-5 h-5 transition-transform"></i></button>
+        <div class="overflow-hidden transition-all duration-300" style="max-height:0"><div class="pl-3 pb-2 space-y-1 text-[15px]">
+          <a href="#heating" class="block py-2 text-muted">Heating</a><a href="#cooling" class="block py-2 text-muted">Air Conditioning</a><a href="#plumbing" class="block py-2 text-muted">Plumbing</a><a href="#drain" class="block py-2 text-muted">Drain Cleaning</a><a href="#electrical" class="block py-2 text-muted">Electrical &amp; Generators</a><a href="#sheet-metal" class="block py-2 text-muted">Sheet Metal</a><a href="#maintenance" class="block py-2 text-muted">Home Maintenance</a><a href="#commercial" class="block py-2 text-muted">Commercial Maintenance</a>
+        </div></div>
+        <a href="super-service-club.html" class="block py-3 font-semibold text-navy border-t border-line">Super Service Club</a>
+        <a href="nest-pro.html" class="block py-3 font-semibold text-navy border-t border-line">Nest Pro</a>
+        <a href="construction.html" class="block py-3 font-semibold text-navy border-t border-line">Construction</a>
+        <a href="blog.html" class="block py-3 font-semibold text-navy border-t border-line">Blog</a>
+        <a href="about.html" class="block py-3 font-semibold text-navy border-t border-line">About</a>
+        <a href="contact.html" class="block py-3 font-semibold text-navy border-t border-line">Contact</a>
+      </nav>
+      <div class="p-4 border-t border-line grid grid-cols-2 gap-3"><a href="tel:8063554663" class="btn btn-outline"><i data-lucide="phone"></i> Call</a><a href="contact.html" class="btn btn-primary">Schedule</a></div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container-x py-16 md:py-20">
+        <nav class="text-sm text-white/60 mb-4" aria-label="Breadcrumb"><a href="index.html" class="hover:text-white">Home</a> <span class="mx-1">/</span> <span class="text-white/90">Services</span></nav>
+        <h1 class="font-display font-extrabold text-4xl md:text-5xl reveal in">Complete home &amp; commercial services</h1>
+        <p class="mt-4 text-lg text-white/80 max-w-2xl reveal in d1">If it heats, cools, carries water, or runs on electricity — we handle it. One trusted contractor for every system in your home or building.</p>
+      </div>
+    </section>
+
+    <!-- QUICK NAV -->
+    <section class="bg-surface border-b border-line sticky top-[68px] z-30">
+      <div class="container-x py-3 flex gap-2 overflow-x-auto text-sm font-semibold">
+        <a href="#heating" class="px-3 py-1.5 rounded-full hover:bg-white text-navy whitespace-nowrap">Heating</a>
+        <a href="#cooling" class="px-3 py-1.5 rounded-full hover:bg-white text-navy whitespace-nowrap">Air Conditioning</a>
+        <a href="#plumbing" class="px-3 py-1.5 rounded-full hover:bg-white text-navy whitespace-nowrap">Plumbing</a>
+        <a href="#drain" class="px-3 py-1.5 rounded-full hover:bg-white text-navy whitespace-nowrap">Drain Cleaning</a>
+        <a href="#electrical" class="px-3 py-1.5 rounded-full hover:bg-white text-navy whitespace-nowrap">Electrical</a>
+        <a href="#sheet-metal" class="px-3 py-1.5 rounded-full hover:bg-white text-navy whitespace-nowrap">Sheet Metal</a>
+        <a href="#maintenance" class="px-3 py-1.5 rounded-full hover:bg-white text-navy whitespace-nowrap">Home Maintenance</a>
+        <a href="#commercial" class="px-3 py-1.5 rounded-full hover:bg-white text-navy whitespace-nowrap">Commercial</a>
+      </div>
+    </section>
+
+    <!-- SERVICE BLOCKS -->
+    <div class="container-x divide-y divide-line">
+      <!-- HEATING -->
+      <section id="heating" class="section scroll-mt-32 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 reveal"><span class="icon-badge warm"><i data-lucide="flame"></i></span><h2 class="mt-5 font-display font-bold text-3xl text-navy">Heating</h2></div>
+        <div class="lg:col-span-7 reveal d1">
+          <p class="text-lg text-muted">Our staff has extensive experience and knowledge of all types of residential and commercial heating systems, furnaces, and heat pumps. Whether you need a quick repair before a Panhandle cold snap or a more efficient replacement, we'll get your home warm and keep it that way.</p>
+          <ul class="mt-5 grid sm:grid-cols-2 gap-3 text-[15px]">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Furnace repair &amp; installation</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Heat pump service</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Seasonal tune-ups</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Energy-efficient upgrades</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary mt-6"><i data-lucide="calendar-check"></i> Schedule heating service</a>
+        </div>
+      </section>
+      <!-- COOLING -->
+      <section id="cooling" class="section scroll-mt-32 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 reveal"><span class="icon-badge"><i data-lucide="snowflake"></i></span><h2 class="mt-5 font-display font-bold text-3xl text-navy">Air Conditioning</h2></div>
+        <div class="lg:col-span-7 reveal d1">
+          <p class="text-lg text-muted">Keeping your home's air conditioning system operating in top condition — or installing a more energy-efficient model — not only keeps you cool, it saves you money. From emergency repairs in the summer heat to full system replacements, we've got you covered.</p>
+          <ul class="mt-5 grid sm:grid-cols-2 gap-3 text-[15px]">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> AC repair &amp; maintenance</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> High-efficiency installs</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Indoor air quality</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Thermostat &amp; smart controls</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary mt-6"><i data-lucide="calendar-check"></i> Schedule AC service</a>
+        </div>
+      </section>
+      <!-- PLUMBING -->
+      <section id="plumbing" class="section scroll-mt-32 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 reveal"><span class="icon-badge"><i data-lucide="droplets"></i></span><h2 class="mt-5 font-display font-bold text-3xl text-navy">Plumbing</h2></div>
+        <div class="lg:col-span-7 reveal d1">
+          <p class="text-lg text-muted">If it's about water, we do it! We offer complete plumbing, water heater, and sewer services for Amarillo, Texas area homeowners. From a dripping faucet to a full repipe, our licensed plumbers handle it cleanly and correctly.</p>
+          <ul class="mt-5 grid sm:grid-cols-2 gap-3 text-[15px]">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Leak &amp; fixture repair</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Water heaters (tank &amp; tankless)</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Sewer line service</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Repipes &amp; new fixtures</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary mt-6"><i data-lucide="calendar-check"></i> Schedule plumbing service</a>
+        </div>
+      </section>
+      <!-- DRAIN -->
+      <section id="drain" class="section scroll-mt-32 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 reveal"><span class="icon-badge"><i data-lucide="waves"></i></span><h2 class="mt-5 font-display font-bold text-3xl text-navy">Drain Cleaning</h2></div>
+        <div class="lg:col-span-7 reveal d1">
+          <p class="text-lg text-muted">We have the know-how and the equipment to get your sewer or drain operating correctly — and we do a thorough cleanup when our work is finished. Slow drains, backups, and stubborn clogs are no match for our team.</p>
+          <ul class="mt-5 grid sm:grid-cols-2 gap-3 text-[15px]">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Drain &amp; sewer clearing</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Camera inspections</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Backup diagnosis</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Thorough cleanup</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary mt-6"><i data-lucide="calendar-check"></i> Schedule drain service</a>
+        </div>
+      </section>
+      <!-- ELECTRICAL -->
+      <section id="electrical" class="section scroll-mt-32 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 reveal"><span class="icon-badge warm"><i data-lucide="zap"></i></span><h2 class="mt-5 font-display font-bold text-3xl text-navy">Electrical &amp; Generators</h2><span class="inline-flex items-center gap-1.5 mt-3 text-sm font-semibold text-heat"><i data-lucide="trophy" class="w-4 h-4"></i> Best Generator Installer 2026</span></div>
+        <div class="lg:col-span-7 reveal d1">
+          <p class="text-lg text-muted">Our licensed electricians can take care of all your electrical needs, from small wiring problems to complex home standby generator installations. Award-winning generator service keeps your home powered when the grid goes down.</p>
+          <ul class="mt-5 grid sm:grid-cols-2 gap-3 text-[15px]">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Wiring &amp; troubleshooting</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Panel upgrades</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Whole-home standby generators</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-trust"></i> Surge protection</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary mt-6"><i data-lucide="calendar-check"></i> Schedule electrical service</a>
+        </div>
+      </section>
+      <!-- SHEET METAL -->
+      <section id="sheet-metal" class="section scroll-mt-32 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 reveal"><span class="icon-badge"><i data-lucide="layers"></i></span><h2 class="mt-5 font-display font-bold text-3xl text-navy">Sheet Metal Fabrication</h2></div>
+        <div class="lg:col-span-7 reveal d1">
+          <p class="text-lg text-muted">Our in-house sheet metal fabrication supports custom ductwork and specialized solutions for residential and commercial projects — built to spec for a precise, efficient fit.</p>
+          <a href="contact.html" class="btn btn-primary mt-6"><i data-lucide="calendar-check"></i> Request a quote</a>
+        </div>
+      </section>
+      <!-- HOME MAINTENANCE -->
+      <section id="maintenance" class="section scroll-mt-32 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 reveal"><span class="icon-badge"><i data-lucide="wrench"></i></span><h2 class="mt-5 font-display font-bold text-3xl text-navy">Home Maintenance</h2></div>
+        <div class="lg:col-span-7 reveal d1">
+          <p class="text-lg text-muted">Regular maintenance keeps your systems running efficiently and helps prevent costly breakdowns. Our <a href="super-service-club.html" class="text-brand font-semibold">Super Service Club</a> bundles annual HVAC, plumbing, and electrical check-ups with priority service and members-only savings.</p>
+          <a href="super-service-club.html" class="btn btn-primary mt-6"><i data-lucide="star"></i> Explore the Super Service Club</a>
+        </div>
+      </section>
+      <!-- COMMERCIAL -->
+      <section id="commercial" class="section scroll-mt-32 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 reveal"><span class="icon-badge"><i data-lucide="building-2"></i></span><h2 class="mt-5 font-display font-bold text-3xl text-navy">Commercial Building Maintenance</h2></div>
+        <div class="lg:col-span-7 reveal d1">
+          <p class="text-lg text-muted">Keep your facility running with commercial building maintenance plans and mechanical commercial construction. We serve businesses across the Texas Panhandle and Western Oklahoma with HVAC, plumbing, electrical, and sheet metal under one contract.</p>
+          <a href="construction.html" class="btn btn-primary mt-6"><i data-lucide="hard-hat"></i> See Construction services</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- EMERGENCY CTA -->
+    <section class="bg-heat text-white">
+      <div class="container-x py-12 md:py-14 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+        <div><h2 class="font-display font-bold text-2xl md:text-3xl">Need service today?</h2><p class="mt-2 text-white/85 text-lg">We answer 24/7 for heating, cooling, plumbing &amp; electrical emergencies.</p></div>
+        <a href="tel:8063554663" class="btn bg-white text-heat hover:bg-white/90 text-lg px-7 py-4 font-bold"><i data-lucide="phone-call"></i> Call 806-355-4663</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy text-white">
+    <div class="container-x py-14 grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <div class="flex items-center gap-2.5"><span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white text-navy font-display font-extrabold text-lg">S</span><span class="font-display font-extrabold text-xl">SCOTTCO</span></div>
+        <p class="mt-4 text-white/70 text-[15px] max-w-xs">Plumbing, heating, air conditioning, drain cleaning &amp; electrical for Amarillo and the Texas Panhandle. Trusted since 1972.</p>
+        <div class="flex items-center gap-3 mt-5 text-white/70"><a href="#" aria-label="Facebook" class="hover:text-white"><i data-lucide="facebook" class="w-5 h-5"></i></a><a href="#" aria-label="Instagram" class="hover:text-white"><i data-lucide="instagram" class="w-5 h-5"></i></a><a href="#" aria-label="TikTok" class="hover:text-white"><i data-lucide="music-2" class="w-5 h-5"></i></a><a href="#" aria-label="LinkedIn" class="hover:text-white"><i data-lucide="linkedin" class="w-5 h-5"></i></a><a href="#" aria-label="X" class="hover:text-white"><i data-lucide="twitter" class="w-5 h-5"></i></a></div>
+      </div>
+      <div><h3 class="font-display font-semibold text-lg">Services</h3><ul class="mt-4 space-y-2.5 text-[15px]"><li><a class="footer-link" href="#heating">Heating</a></li><li><a class="footer-link" href="#cooling">Air Conditioning</a></li><li><a class="footer-link" href="#plumbing">Plumbing</a></li><li><a class="footer-link" href="#drain">Drain Cleaning</a></li><li><a class="footer-link" href="#electrical">Electrical &amp; Generators</a></li><li><a class="footer-link" href="#commercial">Commercial Maintenance</a></li></ul></div>
+      <div><h3 class="font-display font-semibold text-lg">Company</h3><ul class="mt-4 space-y-2.5 text-[15px]"><li><a class="footer-link" href="about.html">About Scottco</a></li><li><a class="footer-link" href="super-service-club.html">Super Service Club</a></li><li><a class="footer-link" href="nest-pro.html">Nest Pro</a></li><li><a class="footer-link" href="construction.html">Construction</a></li><li><a class="footer-link" href="blog.html">Blog</a></li><li><a class="footer-link" href="contact.html">Contact</a></li></ul></div>
+      <div><h3 class="font-display font-semibold text-lg">Get in touch</h3><ul class="mt-4 space-y-3 text-[15px] text-white/75"><li class="flex items-start gap-2.5"><i data-lucide="map-pin" class="w-5 h-5 text-brand mt-0.5"></i><span>4121 SW 50th Ave, PO Box 7729<br/>Amarillo, TX 79109</span></li><li class="flex items-center gap-2.5"><i data-lucide="phone" class="w-5 h-5 text-brand"></i><a class="footer-link" href="tel:8063554663">806-355-4663</a></li><li class="flex items-center gap-2.5"><i data-lucide="printer" class="w-5 h-5 text-brand"></i><span>Fax: 806-359-8507</span></li><li class="flex items-center gap-2.5"><i data-lucide="mail" class="w-5 h-5 text-brand"></i><a class="footer-link" href="mailto:callcenter@scottco.com">callcenter@scottco.com</a></li></ul></div>
+    </div>
+    <div class="border-t border-white/10"><div class="container-x py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-white/60"><p>&copy; <span data-year>2026</span> Scottco. All rights reserved.</p><p class="text-white/50">HVAC: TACLA28389C &nbsp;·&nbsp; Plumbing: M-18615 &nbsp;·&nbsp; Electrical: TECL-22865</p></div></div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>lucide.createIcons();</script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
